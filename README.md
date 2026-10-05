@@ -15,6 +15,7 @@
 [![GitHub followers](https://img.shields.io/github/followers/Mayoranz?style=for-the-badge&logo=github&color=6C63FF&labelColor=1a1a2e)](https://github.com/Mayoranz?tab=followers)
 [![GitHub User's stars](https://img.shields.io/github/stars/Mayoranz?style=for-the-badge&logo=github&color=FFD700&labelColor=1a1a2e)](https://github.com/Mayoranz)
 [![Profile views](https://komarev.com/ghpvc/?username=mayoranz&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS)](https://github.com/Mayoranz)
+[![Profile views](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FMayoranz&count_bg=%236C63FF&title_bg=%231A1A2E&icon=&icon_color=%23E7E7E7&title=PROFILE+VIEWS&edge_flat=false)](https://github.com/Mayoranz)
 
 </div>
 
