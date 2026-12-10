@@ -2,7 +2,7 @@
 
 <!-- Typing SVG Header -->
 <a href="https://andhika.mayoranz.my.id/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=6C63FF&center=true&vCenter=true&width=680&lines=HHi+there%2C+I'm+Andhika+Noor+(Mayoranz)+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Developer;Laravel+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+Flutter;Building+Cool+Stuff+from+Indonesia" alt="Andhika Noor Hidayat - Mayoranz Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=6C63FF&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Andhika+Noor+(Mayoranz)+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Developer;Laravel+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+Flutter;Building+Cool+Stuff+from+Indonesia" alt="Andhika Noor Hidayat - Mayoranz Typing SVG" />
 </a>
 
 <br/>
